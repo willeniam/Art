@@ -34,6 +34,13 @@ export function createGui(r) {
   fp.add(w, "mirrorX").name("左右反転").onChange(rebuild);
   fp.open();
 
+  // ---- 視線（マウス追従） ----
+  if (r.lookState) {
+    const fk = gui.addFolder("視線（マウス追従）");
+    fk.add(r.lookState, "enabled").name("有効");
+    fk.add(r.lookState, "strength", 0, 1.5, 0.05).name("追従の強さ");
+  }
+
   // ---- タイミング ----
   const ft = gui.addFolder("タイミング（秒）");
   ft.add(w, "tIn", 1, 10, 0.1).name("侵入").onChange(rebuild);

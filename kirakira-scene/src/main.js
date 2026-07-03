@@ -9,6 +9,7 @@ import { RunCycle } from "./runCycle.js";
 import { Choreo } from "./choreo.js";
 import { createRain, createNeonSigns, createCables } from "./foreground.js";
 import { createGui } from "./gui.js";
+import { LookController } from "./look.js";
 
 const params = new URLSearchParams(location.search);
 const FREEZE_T = params.has("t") ? parseFloat(params.get("t")) : null;
@@ -112,6 +113,19 @@ const neonBounce = new THREE.PointLight(0xff9040, 1.2, 9, 2);
 scene.add(neonBounce);
 const lightState = { neonBounceBase: 1.1 }; // フリッカーの基準強度（GUIで調整）
 
+// ---------- 視線（マウス追従） ----------
+const lookState = { enabled: true, strength: 1.0 };
+const mouseNdc = new THREE.Vector2(0, 0.05); // 既定は正面やや上
+const lookTarget = new THREE.Object3D(); // VRM の目（lookAt）用ターゲット
+scene.add(lookTarget);
+let look = null;
+const _lookDir = new THREE.Vector3();
+const _headPos = new THREE.Vector3();
+addEventListener("pointermove", (e) => {
+  mouseNdc.x = (e.clientX / innerWidth) * 2 - 1;
+  mouseNdc.y = -(e.clientY / innerHeight) * 2 + 1;
+});
+
 // ---------- ポストプロセス ----------
 const composer = new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene, camera));
@@ -164,6 +178,8 @@ loader.load(
     });
     charRoot.add(vrm.scene);
     run = new RunCycle(vrm);
+    look = new LookController(run.s);
+    if (vrm.lookAt) vrm.lookAt.target = lookTarget; // 目（視線）もマウスへ
 
     const box = new THREE.Box3().setFromObject(vrm.scene);
     const size = box.getSize(new THREE.Vector3());
@@ -184,7 +200,7 @@ createCables(scene);
 
 // ---------- 調整GUI（録画・フリーズ時は非表示） ----------
 if (!FIXED && FREEZE_T === null && !params.has("nogui")) {
-  createGui({ choreo, renderer, hemi, key, rimMagenta, rimCyan, neonBounce, lightState, bloom, fog: scene.fog });
+  createGui({ choreo, renderer, hemi, key, rimMagenta, rimCyan, neonBounce, lightState, lookState, bloom, fog: scene.fog });
 }
 
 // ---------- ループ ----------
@@ -200,6 +216,15 @@ function advance(dt) {
     charRoot.position.copy(s.pos);
     charRoot.rotation.y = s.heading;
     run.update(dt, s);
+
+    // マウス方向のワールド点を求め、頭・首・目を追従（run の上に加算）
+    if (look && lookState.enabled) {
+      const dist = camera.position.distanceTo(s.pos) || 8;
+      _lookDir.set(mouseNdc.x, mouseNdc.y, 0.5).unproject(camera).sub(camera.position).normalize();
+      lookTarget.position.copy(camera.position).addScaledVector(_lookDir, dist);
+      _headPos.set(s.pos.x, 1.4, s.pos.z); // 頭のおおよそのワールド位置
+      look.update(_headPos, lookTarget.position, s.heading, dt, lookState.strength, run.n.neck, run.n.head);
+    }
 
     // フェーズ連動の表情＋自動まばたき
     const em = vrm.expressionManager;

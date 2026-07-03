@@ -42,12 +42,12 @@ export class Choreo {
   constructor() {
     // GUI で編集する調整値。地面上の (x,z) と時間・向き。
     this.wp = {
-      entry: { x: 0.3, z: -16 }, // 走り出し（奥）
+      entry: { x: -8, z: -13.8 }, // 走り出し（奥）
       turn: { x: -0.8, z: 3.6 }, // 手前の切り返し地点（最重要）
       exit: { x: 3.9, z: -20 }, // 駆け抜けの終点（奥）
-      bendIn: 0.0, // 侵入カーブの横反り
-      bendOut: 0.0, // 離脱カーブの横反り
-      tIn: 4.2,
+      bendIn: 1.95, // 侵入カーブの横反り
+      bendOut: 2.15, // 離脱カーブの横反り
+      tIn: 5.7,
       tTurn: 0.75,
       tOut: 4.4,
       tHold: 0.8,
