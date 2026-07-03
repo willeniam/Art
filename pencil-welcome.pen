@@ -8,7 +8,7 @@
       "y": 0,
       "name": "Welcome to Pencil",
       "clip": true,
-      "width": 1720,
+      "width": 2480,
       "height": 1620,
       "layout": "none",
       "children": [
@@ -50,6 +50,7 @@
           "x": 665,
           "y": 110,
           "name": "Game Title Screen (A4)",
+          "enabled": false,
           "clip": true,
           "width": 794,
           "height": 1123,
@@ -1841,6 +1842,7 @@
           "x": 40,
           "y": 1180,
           "name": "Person Illustration (back view)",
+          "enabled": false,
           "width": 400,
           "height": 420,
           "layout": "none",
@@ -2073,6 +2075,1693 @@
               "fill": "#39291F",
               "width": 124,
               "height": 52
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "pNF0a",
+          "x": 1540,
+          "y": 110,
+          "name": "KurisuRig",
+          "width": 800,
+          "height": 1000,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "zaDli",
+              "x": 210,
+              "y": 130,
+              "name": "hair_back",
+              "width": 380,
+              "height": 770,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "bHnCu",
+                  "x": 0,
+                  "y": 0,
+                  "name": "silhouette",
+                  "geometry": "M190 12c-60 0-118 46-132 126-14 82-16 162-14 262 2 120 8 240-2 345l24-65 28 75 28-65 32 70 36-60 34 60 32-70 30 65 28-75 22 65c-8-105-2-225 0-345 2-100 0-180-14-262-14-80-72-126-132-126z",
+                  "viewBox": [
+                    0,
+                    0,
+                    380,
+                    770
+                  ],
+                  "fill": "#843228",
+                  "width": 380,
+                  "height": 770,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2.5
+                },
+                {
+                  "type": "path",
+                  "id": "i3xzn",
+                  "x": 0,
+                  "y": 0,
+                  "name": "highlight",
+                  "geometry": "M84 112c40-48 172-48 212 0-14-24-50-38-106-38-56 0-92 14-106 38z",
+                  "viewBox": [
+                    0,
+                    0,
+                    380,
+                    770
+                  ],
+                  "fill": "#A94E3C",
+                  "width": 380,
+                  "height": 770
+                },
+                {
+                  "type": "path",
+                  "id": "I7qGEV",
+                  "x": 0,
+                  "y": 0,
+                  "name": "strand_1",
+                  "geometry": "M120 70c-28 80-30 230-22 400",
+                  "viewBox": [
+                    0,
+                    0,
+                    380,
+                    770
+                  ],
+                  "width": 380,
+                  "height": 770,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "fFi39",
+                  "x": 0,
+                  "y": 0,
+                  "name": "strand_2",
+                  "geometry": "M260 70c28 80 30 230 22 400",
+                  "viewBox": [
+                    0,
+                    0,
+                    380,
+                    770
+                  ],
+                  "width": 380,
+                  "height": 770,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "wGg5n",
+                  "x": 0,
+                  "y": 0,
+                  "name": "strand_3",
+                  "geometry": "M190 30c-4 100-2 240-4 400",
+                  "viewBox": [
+                    0,
+                    0,
+                    380,
+                    770
+                  ],
+                  "width": 380,
+                  "height": 770,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zOY1a",
+              "x": 140,
+              "y": 410,
+              "name": "body",
+              "width": 520,
+              "height": 590,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "vpAsX",
+                  "x": 0,
+                  "y": 0,
+                  "name": "neck",
+                  "geometry": "M233 0l0 62c0 22 7 32 27 32 20 0 27-10 27-32l0-62z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "He3mH",
+                  "x": 0,
+                  "y": 0,
+                  "name": "neck_shadow",
+                  "geometry": "M233 0l54 0 0 34c0 16-54 16-54 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#EBB09A",
+                  "width": 520,
+                  "height": 590
+                },
+                {
+                  "type": "path",
+                  "id": "v03JzN",
+                  "x": 0,
+                  "y": 0,
+                  "name": "shirt",
+                  "geometry": "M200 80l120 0 12 510-144 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#D8D4CC",
+                  "strokeWidth": 1.5
+                },
+                {
+                  "type": "path",
+                  "id": "eDch8",
+                  "x": 0,
+                  "y": 0,
+                  "name": "collar_left",
+                  "geometry": "M224 74l36 22-36 24c-6-16-6-32 0-46z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#C9C4BA",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "b5uyH",
+                  "x": 0,
+                  "y": 0,
+                  "name": "collar_right",
+                  "geometry": "M296 74l-36 22 36 24c6-16 6-32 0-46z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#C9C4BA",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "ZCFCB",
+                  "x": 0,
+                  "y": 0,
+                  "name": "tie_knot",
+                  "geometry": "M245 96l30 0-7 24-16 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#B8352F",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#8E2722",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "t6Rm3",
+                  "x": 0,
+                  "y": 0,
+                  "name": "tie_body",
+                  "geometry": "M252 120l16 0 15 124-23 28-23-28z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#B8352F",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#8E2722",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "oyoBN",
+                  "x": 0,
+                  "y": 0,
+                  "name": "coat_left",
+                  "geometry": "M238 72c-68 16-128 40-164 80-32 34-46 88-52 158-6 90-8 180-8 280l184 0c6-170 12-330 34-460l6-58z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#F6F4EF",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#A9A296",
+                  "strokeWidth": 2.5
+                },
+                {
+                  "type": "path",
+                  "id": "o6SH8I",
+                  "x": 0,
+                  "y": 0,
+                  "name": "coat_right",
+                  "geometry": "M282 72c68 16 128 40 164 80 32 34 46 88 52 158 6 90 8 180 8 280l-184 0c-6-170-12-330-34-460l-6-58z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#F6F4EF",
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#A9A296",
+                  "strokeWidth": 2.5
+                },
+                {
+                  "type": "path",
+                  "id": "Yc6Kq",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lapel_left",
+                  "geometry": "M238 72l-6 58c-22 130-28 290-34 460l18 0c6-166 12-328 32-462z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#DFDACE",
+                  "width": 520,
+                  "height": 590
+                },
+                {
+                  "type": "path",
+                  "id": "V9CXiH",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lapel_right",
+                  "geometry": "M282 72l6 58c22 130 28 290 34 460l-18 0c-6-166-12-328-32-462z",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "fill": "#DFDACE",
+                  "width": 520,
+                  "height": 590
+                },
+                {
+                  "type": "path",
+                  "id": "D5QeiY",
+                  "x": 0,
+                  "y": 0,
+                  "name": "seam_left",
+                  "geometry": "M92 186c-10 114-6 264 6 404",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#A9A296",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "NQ9UF",
+                  "x": 0,
+                  "y": 0,
+                  "name": "seam_right",
+                  "geometry": "M428 186c10 114 6 264-6 404",
+                  "viewBox": [
+                    0,
+                    0,
+                    520,
+                    590
+                  ],
+                  "width": 520,
+                  "height": 590,
+                  "stroke": "#A9A296",
+                  "strokeWidth": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pqPFu",
+              "x": 270,
+              "y": 155,
+              "name": "head",
+              "width": 260,
+              "height": 290,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "jgvJh",
+                  "x": 0,
+                  "y": 0,
+                  "name": "face",
+                  "geometry": "M130 6c-66 0-114 54-117 120-2 42 11 74 31 106 18 26 54 50 86 53 32-3 68-27 86-53 20-32 33-64 31-106-3-66-51-120-117-120z",
+                  "viewBox": [
+                    0,
+                    0,
+                    260,
+                    290
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 260,
+                  "height": 290,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "tzUFk",
+                  "x": 57,
+                  "y": 200,
+                  "name": "blush_left",
+                  "fill": "#F8B9A08C",
+                  "width": 26,
+                  "height": 11
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Jh3gc",
+                  "x": 177,
+                  "y": 200,
+                  "name": "blush_right",
+                  "fill": "#F8B9A08C",
+                  "width": 26,
+                  "height": 11
+                },
+                {
+                  "type": "path",
+                  "id": "gVtUT",
+                  "x": 0,
+                  "y": 0,
+                  "name": "nose",
+                  "geometry": "M128 218c3 4 4 8 1 11",
+                  "viewBox": [
+                    0,
+                    0,
+                    260,
+                    290
+                  ],
+                  "width": 260,
+                  "height": 290,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rDgin",
+              "x": 305,
+              "y": 310,
+              "name": "eye_whites",
+              "width": 190,
+              "height": 60,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "rJi9s",
+                  "x": 0,
+                  "y": 0,
+                  "name": "white_L",
+                  "geometry": "M10 32c4-18 20-26 36-26 18 0 30 10 33 28 1 10-5 16-19 16-20 0-40-2-50-18z",
+                  "viewBox": [
+                    0,
+                    0,
+                    190,
+                    60
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 190,
+                  "height": 60
+                },
+                {
+                  "type": "path",
+                  "id": "V4gPst",
+                  "x": 0,
+                  "y": 0,
+                  "name": "white_R",
+                  "geometry": "M180 32c-4-18-20-26-36-26-18 0-30 10-33 28-1 10 5 16 19 16 20 0 40-2 50-18z",
+                  "viewBox": [
+                    0,
+                    0,
+                    190,
+                    60
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 190,
+                  "height": 60
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dcWCD",
+              "x": 333,
+              "y": 316,
+              "name": "iris_L",
+              "width": 34,
+              "height": 38,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "n7LOoa",
+                  "x": 0,
+                  "y": 0,
+                  "name": "iris_base",
+                  "fill": "#6A5CA8",
+                  "width": 34,
+                  "height": 38,
+                  "stroke": "#3F3670",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "zXXcR",
+                  "x": 9,
+                  "y": 11,
+                  "name": "pupil",
+                  "fill": "#2A2450",
+                  "width": 16,
+                  "height": 18
+                },
+                {
+                  "type": "ellipse",
+                  "id": "YLnNg",
+                  "x": 4,
+                  "y": 5,
+                  "name": "hl_big",
+                  "fill": "#FFFFFF",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "n4F1k",
+                  "x": 21,
+                  "y": 25,
+                  "name": "hl_small",
+                  "fill": "#C9C2ECCC",
+                  "width": 8,
+                  "height": 8
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RNtm1",
+              "x": 433,
+              "y": 316,
+              "name": "iris_R",
+              "width": 34,
+              "height": 38,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "pnOsV",
+                  "x": 0,
+                  "y": 0,
+                  "name": "iris_base",
+                  "fill": "#6A5CA8",
+                  "width": 34,
+                  "height": 38,
+                  "stroke": "#3F3670",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "BZltR",
+                  "x": 9,
+                  "y": 11,
+                  "name": "pupil",
+                  "fill": "#2A2450",
+                  "width": 16,
+                  "height": 18
+                },
+                {
+                  "type": "ellipse",
+                  "id": "I2zIGz",
+                  "x": 4,
+                  "y": 5,
+                  "name": "hl_big",
+                  "fill": "#FFFFFF",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "XrkZi",
+                  "x": 21,
+                  "y": 25,
+                  "name": "hl_small",
+                  "fill": "#C9C2ECCC",
+                  "width": 8,
+                  "height": 8
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "v30wX",
+              "x": 300,
+              "y": 300,
+              "name": "lids_open",
+              "width": 200,
+              "height": 70,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "g7zuiC",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_top_L",
+                  "geometry": "M14 42c6-22 22-32 38-32 16 0 28 10 33 26",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "a96fz",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_flick_L",
+                  "geometry": "M14 42c-4-4-6-8-6-14",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "yztQl",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_bottom_L",
+                  "geometry": "M20 58c16 6 40 6 60 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "q6efKZ",
+                  "x": 0,
+                  "y": 0,
+                  "name": "crease_L",
+                  "geometry": "M26 8c16-8 38-8 52-1",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#D9A78E",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "NjcQL",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_top_R",
+                  "geometry": "M186 42c-6-22-22-32-38-32-16 0-28 10-33 26",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "h9vbV",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_flick_R",
+                  "geometry": "M186 42c4-4 6-8 6-14",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "Gqchb",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_bottom_R",
+                  "geometry": "M180 58c-16 6-40 6-60 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "CwflZ",
+                  "x": 0,
+                  "y": 0,
+                  "name": "crease_R",
+                  "geometry": "M174 8c-16-8-38-8-52-1",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#D9A78E",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XSncc",
+              "x": 368,
+              "y": 390,
+              "name": "mouth_closed",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "Kegt2",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lip_line",
+                  "geometry": "M10 20c14 4 30 4 44 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "width": 64,
+                  "height": 42,
+                  "stroke": "#A05A48",
+                  "strokeWidth": 3,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "I51QuL",
+              "x": 255,
+              "y": 140,
+              "name": "bangs",
+              "width": 290,
+              "height": 185,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "Dfb9I",
+                  "x": 0,
+                  "y": 8,
+                  "name": "bangs_shadow",
+                  "geometry": "M145 4c-55 0-101 24-115 66-4 18-2 32 4 44l18 46c4-28 8-38 14-44l22 62c6-36 10-46 18-52l22 44c6-30 8-38 14-44l22 56c6-36 8-46 14-54l20 40c4-28 6-38 12-46l18 28c4-22 6-30 10-38l20 6c6-16 10-28 6-46-14-42-62-68-119-68z",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "fill": "#C9765C4D",
+                  "width": 290,
+                  "height": 185
+                },
+                {
+                  "type": "path",
+                  "id": "LOKUr",
+                  "x": 0,
+                  "y": 0,
+                  "name": "bangs_main",
+                  "geometry": "M145 4c-55 0-101 24-115 66-4 18-2 32 4 44l18 46c4-28 8-38 14-44l22 62c6-36 10-46 18-52l22 44c6-30 8-38 14-44l22 56c6-36 8-46 14-54l20 40c4-28 6-38 12-46l18 28c4-22 6-30 10-38l20 6c6-16 10-28 6-46-14-42-62-68-119-68z",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "fill": "#843228",
+                  "width": 290,
+                  "height": 185,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2.5
+                },
+                {
+                  "type": "path",
+                  "id": "txNp8",
+                  "x": 0,
+                  "y": 0,
+                  "name": "bangs_shine",
+                  "geometry": "M70 84c40-40 140-48 174-20-34-12-124-4-174 20z",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "fill": "#A94E3C",
+                  "width": 290,
+                  "height": 185
+                },
+                {
+                  "type": "path",
+                  "id": "vqS1m",
+                  "x": 0,
+                  "y": 0,
+                  "name": "flow_1",
+                  "geometry": "M196 16c-38 26-78 68-100 136",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "width": 290,
+                  "height": 185,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "gtIXG",
+                  "x": 0,
+                  "y": 0,
+                  "name": "flow_2",
+                  "geometry": "M212 28c-26 36-50 76-60 134",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "width": 290,
+                  "height": 185,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "bcG3s",
+                  "x": 0,
+                  "y": 0,
+                  "name": "flow_3",
+                  "geometry": "M180 10c-40 28-78 70-100 132",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "width": 290,
+                  "height": 185,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "a7QBiw",
+                  "x": 0,
+                  "y": 0,
+                  "name": "flow_4",
+                  "geometry": "M226 40c-4 30-10 56-20 80",
+                  "viewBox": [
+                    0,
+                    0,
+                    290,
+                    185
+                  ],
+                  "width": 290,
+                  "height": 185,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j83qg",
+              "x": 245,
+              "y": 200,
+              "name": "hair_side_L",
+              "width": 90,
+              "height": 560,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "Q6T75U",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lock",
+                  "geometry": "M45 5c-25 20-37 55-35 105 2 110 8 240-2 360-2 40 2 70 14 82 8-22 4-52 8-82 12-110 10-250 12-350 14-40 20-80 3-115z",
+                  "viewBox": [
+                    0,
+                    0,
+                    90,
+                    560
+                  ],
+                  "fill": "#843228",
+                  "width": 90,
+                  "height": 560,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iQjMc",
+              "x": 465,
+              "y": 200,
+              "name": "hair_side_R",
+              "width": 90,
+              "height": 560,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "AMNC0",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lock",
+                  "geometry": "M45 5c25 20 37 55 35 105-2 110-8 240 2 360 2 40-2 70-14 82-8-22-4-52-8-82-12-110-10-250-12-350-14-40-20-80-3-115z",
+                  "viewBox": [
+                    0,
+                    0,
+                    90,
+                    560
+                  ],
+                  "fill": "#843228",
+                  "width": 90,
+                  "height": 560,
+                  "stroke": "#571E16",
+                  "strokeWidth": 2.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cV6kl",
+              "x": 300,
+              "y": 286,
+              "name": "brows_normal",
+              "width": 200,
+              "height": 30,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "p8BM35",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_L",
+                  "geometry": "M18 18c18-10 44-12 64-6",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "DRGNV",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_R",
+                  "geometry": "M182 18c-18-10-44-12-64-6",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bD5ZZ",
+          "x": 1540,
+          "y": 1180,
+          "name": "KurisuVariants",
+          "fill": "#F0EEE9",
+          "gap": 24,
+          "padding": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KAj9L",
+              "name": "lids_half",
+              "width": 200,
+              "height": 70,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "fGqOj",
+                  "x": 0,
+                  "y": 0,
+                  "name": "skin_L",
+                  "geometry": "M15 42c4-18 20-26 36-26 18 0 30 10 33 28-24-8-50-8-69-2z",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#FDE3D2",
+                  "strokeWidth": 4
+                },
+                {
+                  "type": "path",
+                  "id": "J6QaL",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_L",
+                  "geometry": "M15 42c19-7 47-7 69 2",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "eQqES",
+                  "x": 0,
+                  "y": 0,
+                  "name": "skin_R",
+                  "geometry": "M185 42c-4-18-20-26-36-26-18 0-30 10-33 28 24-8 50-8 69-2z",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#FDE3D2",
+                  "strokeWidth": 4
+                },
+                {
+                  "type": "path",
+                  "id": "iThwC",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_R",
+                  "geometry": "M185 42c-19-7-47-7-69 2",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "B3jfN",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lower_L",
+                  "geometry": "M20 58c16 6 40 6 60 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "FEOME",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lower_R",
+                  "geometry": "M180 58c-16 6-40 6-60 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NaQgC",
+              "name": "lids_closed",
+              "width": 200,
+              "height": 70,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "DZ9uY",
+                  "x": 0,
+                  "y": 0,
+                  "name": "skin_L",
+                  "geometry": "M15 42c4-18 20-26 36-26 18 0 30 10 33 28 1 10-5 16-19 16-20 0-40-2-50-18z",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#FDE3D2",
+                  "strokeWidth": 6
+                },
+                {
+                  "type": "path",
+                  "id": "OIwsC",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_L",
+                  "geometry": "M18 48c20 12 46 12 66 2",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "tUsQW",
+                  "x": 0,
+                  "y": 0,
+                  "name": "skin_R",
+                  "geometry": "M185 42c-4-18-20-26-36-26-18 0-30 10-33 28-1 10 5 16 19 16 20 0 40-2 50-18z",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#FDE3D2",
+                  "strokeWidth": 6
+                },
+                {
+                  "type": "path",
+                  "id": "hwmlA",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_R",
+                  "geometry": "M182 48c-20 12-46 12-66 2",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VORyF",
+              "name": "brows_up",
+              "width": 200,
+              "height": 30,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "g3Rsp",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_L",
+                  "geometry": "M18 20c16-16 44-20 66-14",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "YGTau",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_R",
+                  "geometry": "M182 20c-16-16-44-20-66-14",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WXWF7",
+              "name": "brows_knit",
+              "width": 200,
+              "height": 30,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "fYWCf",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_L",
+                  "geometry": "M20 8c20-6 46 0 64 12",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "SH7OU",
+                  "x": 0,
+                  "y": 0,
+                  "name": "brow_R",
+                  "geometry": "M180 8c-20-6-46 0-64 12",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    30
+                  ],
+                  "width": 200,
+                  "height": 30,
+                  "stroke": "#6B2B24",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dw5tx",
+              "name": "mouth_a",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "zQYFN",
+                  "x": 0,
+                  "y": 0,
+                  "name": "outer",
+                  "geometry": "M14 8c10-4 26-4 36 0 4 12-2 26-18 28-16-2-22-16-18-28z",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "fill": "#7E3A34",
+                  "width": 64,
+                  "height": 42,
+                  "stroke": "#5A2622",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "SAYbx",
+                  "x": 0,
+                  "y": 0,
+                  "name": "teeth",
+                  "geometry": "M18 9l28 0-2 6c-8 3-16 3-24 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 64,
+                  "height": 42
+                },
+                {
+                  "type": "ellipse",
+                  "id": "devIn",
+                  "x": 20,
+                  "y": 26,
+                  "name": "tongue",
+                  "fill": "#C96B5E",
+                  "width": 24,
+                  "height": 9
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g8n6c",
+              "name": "mouth_i",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "N7RiIL",
+                  "x": 0,
+                  "y": 0,
+                  "name": "outer",
+                  "geometry": "M8 14c16-4 32-4 48 0-6 12-42 12-48 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 64,
+                  "height": 42,
+                  "stroke": "#5A2622",
+                  "strokeWidth": 2.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W5YTq",
+              "name": "mouth_u",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "QcN8D",
+                  "x": 23,
+                  "y": 10,
+                  "name": "outer",
+                  "fill": "#7E3A34",
+                  "width": 18,
+                  "height": 22,
+                  "stroke": "#5A2622",
+                  "strokeWidth": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JBD94",
+              "name": "mouth_e",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "L011N7",
+                  "x": 0,
+                  "y": 0,
+                  "name": "outer",
+                  "geometry": "M10 12c14-4 30-4 44 0-2 16-14 22-22 22-8 0-20-6-22-22z",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "fill": "#7E3A34",
+                  "width": 64,
+                  "height": 42,
+                  "stroke": "#5A2622",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "path",
+                  "id": "xmGJ9",
+                  "x": 0,
+                  "y": 0,
+                  "name": "teeth",
+                  "geometry": "M14 13l36 0-2 5c-12 3-22 3-32 0z",
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    42
+                  ],
+                  "fill": "#FFFFFF",
+                  "width": 64,
+                  "height": 42
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kx8PT",
+              "name": "mouth_o",
+              "width": 64,
+              "height": 42,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "F0n3iI",
+                  "x": 18,
+                  "y": 5,
+                  "name": "outer",
+                  "fill": "#7E3A34",
+                  "width": 28,
+                  "height": 33,
+                  "stroke": "#5A2622",
+                  "strokeWidth": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "cvcOx",
+                  "x": 24,
+                  "y": 26,
+                  "name": "tongue",
+                  "fill": "#C96B5E",
+                  "width": 16,
+                  "height": 8
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "O6rxWe",
+              "name": "lids_wink",
+              "width": 200,
+              "height": 70,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "ltjUD",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_top_L",
+                  "geometry": "M14 42c6-22 22-32 38-32 16 0 28 10 33 26",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "NDN5o",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_flick_L",
+                  "geometry": "M14 42c-4-4-6-8-6-14",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "O5d5U2",
+                  "x": 0,
+                  "y": 0,
+                  "name": "lash_bottom_L",
+                  "geometry": "M20 58c16 6 40 6 60 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#C08A76",
+                  "strokeWidth": 2.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "G4iWsz",
+                  "x": 0,
+                  "y": 0,
+                  "name": "crease_L",
+                  "geometry": "M26 8c16-8 38-8 52-1",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#D9A78E",
+                  "strokeWidth": 2,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "fHPsw",
+                  "x": 0,
+                  "y": 0,
+                  "name": "skin_R",
+                  "geometry": "M185 42c-4-18-20-26-36-26-18 0-30 10-33 28-1 10 5 16 19 16 20 0 40-2 50-18z",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "fill": "#FDE3D2",
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#FDE3D2",
+                  "strokeWidth": 6
+                },
+                {
+                  "type": "path",
+                  "id": "Z40USw",
+                  "x": 0,
+                  "y": 0,
+                  "name": "wink_arch",
+                  "geometry": "M118 44c12-18 50-18 64-2",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 5.5,
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "path",
+                  "id": "ZPx84",
+                  "x": 0,
+                  "y": 0,
+                  "name": "wink_flick",
+                  "geometry": "M182 42c6-4 8-10 8-16",
+                  "viewBox": [
+                    0,
+                    0,
+                    200,
+                    70
+                  ],
+                  "width": 200,
+                  "height": 70,
+                  "stroke": "#4A2E28",
+                  "strokeWidth": 4.5,
+                  "strokeLinecap": "round"
+                }
+              ]
             }
           ]
         }

@@ -37,3 +37,13 @@
 ## 保存について
 - **Pencil MCP に「保存」ツールは無い。** `batch_design` の変更は Pencil エディタにリアルタイム反映され、永続化はエディタ側が担当する。
 - したがって Claude 側から明示的な保存操作はできない。保存はユーザーがエディタで行う（前回のファイルは保存済み）。
+
+## キャラリグ（Pencil→PixiJS）フロー（紅莉栖で確立・2026-07）
+- リグは `KurisuRig`（`pNF0a`、800×1000、YKsGt 内）＋差分棚 `KurisuVariants`（`bD5ZZ`）。実装は `kurisu-app/`（Vite+React+PixiJS、`npm run dev`）。
+- パーツは「各パーツ＝layout:none の frame（明示 x/y/w/h）＋中に viewBox 1:1 の path」で作ると、frame の x/y がそのまま PixiJS 配置オフセットになる。
+- 差分（口ビゼーム・まぶた・眉）は同一サイズの frame で作り、デフォルトだけリグ内・残りは差分棚に置く。アンカー座標はマニフェスト側で共有。
+- `export_nodes` はストロークのはみ出し分だけ bbox が広がる（例: body -1.25px, iris -1px）。書き出し後に PNG 実寸を確認してオフセット補正。
+- **`flipX` は左上角基準で反転**し、想定位置から大きくズレる。左右対称パーツはジオメトリを手でミラーして別ノードにする方が確実。
+- **レンダーキャッシュ（get_screenshot / export_nodes 共通）は「子リストの構造変更」でしか無効化されない。** 孫のプロパティ変更や自身の x 変更では古い画像が返り続ける。対策＝対象フレームに不可視ダミー（1×1 透明 rect）を Insert → 書き出し → Delete でキャッシュを割る。
+- Node 20.15 環境では Vite 8 が動かない（rolldown バイナリ欠落＋engine 不足）。**Vite 5 系に落とすと通る。**
+- 動作検証は `playwright-core`（ブラウザDL不要、ローカル Chrome の executablePath 指定）でスクショ＋console 監視が手軽。`chrome --headless --screenshot` は virtual-time-budget とテクスチャ読込のレースで空キャンバスになる。
